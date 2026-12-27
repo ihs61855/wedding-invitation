@@ -133,9 +133,8 @@ Open Graph와 Twitter Card 메타데이터에 절대 주소로 연결했으며, 
 | 파일 | 용도 |
 |---|---|
 | `images/main.jpg` | 첫 화면 대표 사진, 공유 썸네일의 원본 |
-| `images/gallery-01.jpg` ~ `images/gallery-19.jpg` | `new` 폴더의 사진만 원래 파일명 역순으로 배치한 갤러리 19장 |
+| `images/gallery-01.jpg` ~ `images/gallery-19.jpg` | `new` 폴더의 사진만 원래 파일명 역순으로 배치한 갤러리 19장 (01번은 하단 마무리에도 사용) |
 | `images/thumbs/gallery-01.jpg` ~ `gallery-19.jpg` | 갤러리 선택 버튼에 사용하는 작은 사진 |
-| `images/closing.jpg` | 하단 마무리 사진 |
 | `images/share-thumbnail.jpg` | 링크 공유 미리보기 썸네일 (1200×630) |
 | `images/map.png` | 교통 안내의 셔틀버스 탑승 위치 약도 (클릭하면 크게 보기) |
 
@@ -149,7 +148,7 @@ Open Graph와 Twitter Card 메타데이터에 절대 주소로 연결했으며, 
 현재 갤러리는 저장소 상위 `new` 폴더의 사진 19장만 사용합니다.
 원래 파일명을 역순으로 정렬해 `_18`, `_17`, …, `_01`, 번호 없는 파일 순서로 연결했습니다.
 원본 19장은 저장소 상위의 `photo-originals-gallery` 폴더로 옮겨 보관하고, `images`에는 비율을 유지하며 크기와 용량을 줄인 웹용 파일을 배치했습니다.
-하단 마무리 사진은 `closing.jpg`로 분리해 갤러리와 독립적으로 관리합니다.
+하단 마무리에도 새 갤러리 첫 사진을 사용하며, 이전 갤러리 사진 파일은 사이트에서 제거했습니다.
 글꼴은 Google Fonts에서 불러오며 연결되지 않으면 시스템 바탕체를 사용합니다.
 
 ## 검증
