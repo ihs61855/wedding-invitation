@@ -133,8 +133,9 @@ Open Graph와 Twitter Card 메타데이터에 절대 주소로 연결했으며, 
 | 파일 | 용도 |
 |---|---|
 | `images/main.jpg` | 첫 화면 대표 사진, 공유 썸네일의 원본 |
-| `images/gallery-01.jpg` ~ `images/gallery-10.jpg` | 중간 갤러리 1~10번 사진 (`gallery-01.jpg`는 하단 마무리 사진에도 사용) |
-| `images/thumbs/gallery-01.jpg` ~ `gallery-10.jpg` | 갤러리 선택 버튼에 사용하는 작은 사진 |
+| `images/gallery-01.jpg` ~ `images/gallery-19.jpg` | `new` 폴더의 사진만 원래 파일명 역순으로 배치한 갤러리 19장 |
+| `images/thumbs/gallery-01.jpg` ~ `gallery-19.jpg` | 갤러리 선택 버튼에 사용하는 작은 사진 |
+| `images/closing.jpg` | 하단 마무리 사진 |
 | `images/share-thumbnail.jpg` | 링크 공유 미리보기 썸네일 (1200×630) |
 | `images/map.png` | 교통 안내의 셔틀버스 탑승 위치 약도 (클릭하면 크게 보기) |
 
@@ -144,9 +145,11 @@ Open Graph와 Twitter Card 메타데이터에 절대 주소로 연결했으며, 
 갤러리 사진 목록과 전체 수는 이 버튼들에서 자동으로 읽습니다. 초기 HTML의 전체 수와 확대 화면의 초기 숫자도 함께 맞춥니다.
 대표 사진을 교체하면 `share-preview.html`의 사진 주소도 갱신한 뒤 공유 썸네일을 다시 생성하고 공유 이미지 주소의 `v` 값을 갱신합니다.
 
-2026년 11월 21일 업로드한 `newImage/main.jpg`는 대표 사진으로,
-번호 없는 카카오톡 사진과 `_02`~`_10` 사진은 각각 `gallery-01.jpg`~`gallery-10.jpg`로 정리했습니다.
-사이트용 사진은 원래 비율을 유지하며 크기와 JPEG 용량을 줄였고, 원본은 저장소 상위의 `photo-originals-20261121-c431a8c4` 폴더에 보관했습니다.
+대표 사진은 앞서 업로드한 `newImage/main.jpg`를 사용하며, 그 원본은 저장소 상위의 `photo-originals-20261121-c431a8c4` 폴더에 보관합니다.
+현재 갤러리는 저장소 상위 `new` 폴더의 사진 19장만 사용합니다.
+원래 파일명을 역순으로 정렬해 `_18`, `_17`, …, `_01`, 번호 없는 파일 순서로 연결했습니다.
+원본 19장은 저장소 상위의 `photo-originals-gallery` 폴더로 옮겨 보관하고, `images`에는 비율을 유지하며 크기와 용량을 줄인 웹용 파일을 배치했습니다.
+하단 마무리 사진은 `closing.jpg`로 분리해 갤러리와 독립적으로 관리합니다.
 글꼴은 Google Fonts에서 불러오며 연결되지 않으면 시스템 바탕체를 사용합니다.
 
 ## 검증
